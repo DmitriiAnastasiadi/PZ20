@@ -31,7 +31,6 @@ pz4-monitoring/
 ## Установка зависимостей
 
 ```powershell
-cd "c:\Users\dimma\Desktop\ПИШ\2 СЕМ\Технологии создания ПО\PZ20"
 go mod tidy
 ```
 
